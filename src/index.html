@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Crypt of the Hollow Lamp</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🏮</text></svg>"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+
+      <div id="hud" class="layer" hidden>
+        <div class="hud-top">
+          <div class="xp-track"><div class="xp-fill" id="xp-fill"></div></div>
+          <div class="hud-row">
+            <div class="chip" id="chip-level">LV 1</div>
+            <div class="timer" id="timer">0:00</div>
+            <div class="chip chip-gold" id="chip-gold">0</div>
+          </div>
+          <div class="boss-wrap" id="boss-wrap" hidden>
+            <div class="boss-name" id="boss-name"></div>
+            <div class="boss-track"><div class="boss-fill" id="boss-fill"></div></div>
+          </div>
+        </div>
+
+        <div id="banners"></div>
+
+        <div class="hud-bottom">
+          <div class="hp-wrap">
+            <div class="hp-track">
+              <div class="hp-fill" id="hp-fill"></div>
+              <div class="hp-label" id="hp-label">100 / 100</div>
+            </div>
+          </div>
+          <div class="slots">
+            <div class="slot-row" id="slot-weapons"></div>
+            <div class="slot-row" id="slot-passives"></div>
+          </div>
+          <div class="hud-meta">
+            <span id="kills-label">0 slain</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="overlay" class="layer"></div>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
